@@ -21,7 +21,7 @@ experiences:
   - companyName: "Enspirit Technologies Pvt Ltd"
     companyLogo: "/Assets/enspirit.jpg"
     position: "Full Stack Engineer"
-    duration: "May 2026 - Present"
+    duration: "May 2025 - Present"
     description: "Working on gaming platform applications and healthcare applications."
     iconBg: "#263b4a"
 ---
