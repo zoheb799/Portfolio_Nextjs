@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Khaja Zoheb Uddin | Full Stack Developer",
-  description: "Portfolio of Khaja Zoheb Uddin, full stack developer and DevOps engineer.",
+  title: "Khaja Zoheb Uddin | Full Stack Engineer & DevOps Engineer",
+  description: "Portfolio of Khaja Zoheb Uddin, full stack Engineer and DevOps engineer.",
 };
 
 export default function RootLayout({

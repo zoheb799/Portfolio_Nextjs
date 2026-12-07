@@ -21,7 +21,7 @@ projects:
 
       Auralis is designed for research and decision support, not for executing trades or processing payments.
 
-    role: "Full Stack Developer"
+    role: "Full Stack Engineer"
 
     highlights:
       - "Stocks, IPOs, and mutual fund research."

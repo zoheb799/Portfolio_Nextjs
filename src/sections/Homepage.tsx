@@ -27,7 +27,7 @@ const ToneMapping = dynamic(() =>
   import("@react-three/postprocessing").then(mod => mod.ToneMapping), { ssr: false }
 );
 
-const roles = ["Full Stack Developer", "DevOps Engineer", "UI/UX Designer"];
+const roles = ["Full Stack Engineer", "DevOps Engineer", "UI/UX Designer"];
 
 const Homepage: React.FC = () => {
   const [index, setIndex] = useState(0);

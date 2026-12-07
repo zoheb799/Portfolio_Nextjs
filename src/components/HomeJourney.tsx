@@ -24,7 +24,7 @@ export default function HomeJourney({ projectsSection }: { projectsSection: Reac
       <div id="cinematic-journey" className="relative z-10">
         <section id="home" className="cinematic-section hero-section" aria-label="Introduction">
           <div className="cinematic-copy hero-copy">
-            <p className="eyebrow">Full Stack Developer / AI Enthusiast</p>
+            <p className="eyebrow">Full Stack Engineer / AI Enthusiast</p>
             <h1><span>Zoheb</span> Uddin</h1>
             <p className="lede">I build intelligent, performant digital products across React, Node.js, Python and modern 3D experiences.</p>
             <div className="hero-actions">
