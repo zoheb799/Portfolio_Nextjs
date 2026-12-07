@@ -1,3 +1,5 @@
+"use client";
+
 import React, { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react"; // ✅ Lucide icons
 import Link from "next/link";

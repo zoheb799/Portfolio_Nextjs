@@ -149,7 +149,7 @@ const Homepage: React.FC = () => {
 
 export default memo(Homepage);
 
-// === Kamdo GLTF Model ===
+// === Legacy Kamdo GLTF Model ===
 type KamdoProps = JSX.IntrinsicElements["group"];
 
 const Kamdo = memo((props: KamdoProps) => {

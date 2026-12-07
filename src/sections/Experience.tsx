@@ -1,6 +1,7 @@
 "use client";
 import React, { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
+import Image from "next/image";
 import { motion } from "framer-motion";
 
 // Dynamic import to prevent SSR issues with `VerticalTimeline`
@@ -31,34 +32,6 @@ type ExperienceCardProps = {
   index: number;
 };
 
-// Experience data
-const experiences: ExperienceItem[] = [
-  {
-    companyName: "TechCorp",
-    companyLogo: "https://via.placeholder.com/50",
-    position: "Software Engineer",
-    duration: "Jan 2021 - Dec 2022",
-    description: "Worked on building scalable web applications.",
-    iconBg: "#1f2937",
-  },
-  {
-    companyName: "InnovateX",
-    companyLogo: "https://via.placeholder.com/50",
-    position: "Frontend Developer",
-    duration: "Feb 2020 - Dec 2020",
-    description: "Focused on creating responsive user interfaces.",
-    iconBg: "#4b5563",
-  },
-  {
-    companyName: "DataSolutions",
-    companyLogo: "https://via.placeholder.com/50",
-    position: "Data Analyst",
-    duration: "Mar 2018 - Jan 2020",
-    description: "Analyzed large datasets to extract insights.",
-    iconBg: "#111827",
-  },
-];
-
 // Card component
 const ExperienceCard: React.FC<ExperienceCardProps> = ({ experience, index }) => {
   const [mounted, setMounted] = useState(false);
@@ -75,11 +48,13 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ experience, index }) =>
       iconStyle={{ background: experience.iconBg }}
       icon={
         mounted ? (
-          <div className="flex justify-center items-center w-full h-full">
-            <img
+          <div className="flex justify-center items-center w-full h-full overflow-hidden rounded-full">
+            <Image
               src={experience.companyLogo}
               alt={experience.companyName}
-              className="w-[60%] h-[60%] object-contain"
+              width={50}
+              height={50}
+              className="w-full h-full object-cover"
             />
           </div>
         ) : null
@@ -103,6 +78,26 @@ const ExperienceCard: React.FC<ExperienceCardProps> = ({ experience, index }) =>
 
 // Parent component
 const Experience: React.FC = () => {
+  const [experiences, setExperiences] = useState<ExperienceItem[]>([]);
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    fetch("/api/experience", { signal: controller.signal })
+      .then((response) => {
+        if (!response.ok) throw new Error("Unable to load experience data");
+        return response.json() as Promise<ExperienceItem[]>;
+      })
+      .then(setExperiences)
+      .catch((error: unknown) => {
+        if (error instanceof Error && error.name !== "AbortError") {
+          console.error(error);
+        }
+      });
+
+    return () => controller.abort();
+  }, []);
+
   return (
     <div>
       <motion.div>

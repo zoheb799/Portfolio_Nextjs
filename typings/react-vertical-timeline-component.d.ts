@@ -1,3 +1,5 @@
+declare module '*.css';
+
 declare module 'react-vertical-timeline-component' {
   import * as React from 'react';
 

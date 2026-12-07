@@ -11,7 +11,7 @@ const skills = {
     "Javascript", "React", "NextJS", "TailwindCSS",
     "TypeScript", "NodeJS", "Express", "PostgreSQL", "REST API"
   ],
-  devops: ["Git", "GitHub", "CI/CD", "Docker", "Jenkins", "Linux", "Vercel"],
+  devops: ["Git", "GitHub", "CI/CD", "Docker", "Jenkins", "Linux", "Vercel", "AWS", "Nginx"],
   uiux: ["Figma", "Adobe XD", "Framer", "ShadCN-UI", "Threejs","Html","Css",]
 };
 
@@ -76,7 +76,7 @@ function Cloud({ words, radius = 20 }: { words: string[]; radius?: number }) {
 
 const About: React.FC = () => {
   return (
-    <section className="min-h-screen bg-gradient-to-br from-[#0f0f1a] to-[#1a1a2e] text-white px-6 py-20 rounded-t-[7rem] justify-center items-center flex">
+    <section className="w-full min-h-[82vh] text-white py-20 justify-center items-center flex">
   <div className="max-w-7xl mx-auto">
 
     <h1 className="text-6xl font-bold tracking-wide text-left">About Me</h1>
