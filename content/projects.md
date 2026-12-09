@@ -354,7 +354,7 @@ projects:
       - label: "Server Repository"
         url: "https://github.com/zoheb799/Server_FIlter_Pixel"
 
-    liveDemo: null
+    liveDemo: "https://frontend-filter-pixel.vercel.app/"
 
     coverImage: "/Assets/projects/filter-pixel-bg.png"
 
